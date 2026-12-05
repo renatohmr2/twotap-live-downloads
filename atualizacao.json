@@ -1,9 +1,9 @@
 {
-    "versao":  "1.2.5",
+    "versao":  "1.2.6",
     "base":  "1.2.2",
-    "tamanho":  262691,
-    "sha256":  "002f708aae17b40984a640b01e345fee1f772985a4ea1a0da63a93526f2141f9",
-    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.5/atualizacao-1.2.5.zip",
-    "notas":  "Assinar ficou mais fácil: escolha o plano dentro do programa e pague por Pix (QR Code ou copia e cola) | Assim que o Pix é pago, a licença ativa sozinha neste computador, sem precisar copiar chave | A chave fica salva para a próxima abertura: é só clicar em Verificar Licença Salva | Renovação por Pix soma os meses na licença que você já tem",
-    "publicado":  "2026-12-05T15:39:36.8031926Z"
+    "tamanho":  321018,
+    "sha256":  "79774ebf6dac694cf8c8030f42329c0906dd04dcd6603bde049a6f3fb5f5e025",
+    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.6/atualizacao-1.2.6.zip",
+    "notas":  "Visual novo: painel em azul, roxo e rosa, com brilho e animações em todas as abas | Logo nova do TwoTap Live | Painel inicial reorganizado: cartão AO VIVO com tempo de live, números da live, dólar, ações rápidas e ferramentas | Gráfico Visão da live: presentes, curtidas, chat e seguidores por minuto nos últimos 30 minutos | Botão Conectar no topo, funciona em qualquer aba | Menu com ícones novos e cartão da assinatura no fim",
+    "publicado":  "2026-12-05T16:31:22.1431322Z"
 }
