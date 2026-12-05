@@ -1,9 +1,9 @@
 {
-    "versao":  "1.2.7",
+    "versao":  "1.2.8",
     "base":  "1.2.2",
-    "tamanho":  319378,
-    "sha256":  "030e077b0b86abcb24f32a6b91c8e8bfecea3a5b99c28c42419c0ebaf7d72773",
-    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.7/atualizacao-1.2.7.zip",
-    "notas":  "Barra de cima nova, mais limpa e profissional | Menu lateral redesenhado, com ícones e grupos mais claros | O botão de menu (☰) agora esconde o menu inteiro e deixa a tela maior; clique de novo para trazer de volta | Topo, menu e botões agora seguem a cor do tema escolhido em Aparência",
-    "publicado":  "2026-12-05T19:02:28.2642082Z"
+    "tamanho":  527731,
+    "sha256":  "82c3a679070c78191a0c609c080484b08f7f7a45fecce56a497e18e725890bb2",
+    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.8/atualizacao-1.2.8.zip",
+    "notas":  "Ícone novo do programa com a logo nova (barra de tarefas, atalho e janela) | A barra de cima da janela agora fica na cor do tema escolhido | Botão novo ao lado da engrenagem para verificar e instalar atualizações sem precisar fechar o programa",
+    "publicado":  "2026-12-05T19:37:43.1642823Z"
 }
