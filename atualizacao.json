@@ -1,1 +1,9 @@
-{ "versao": "1.2.2", "base": "1.2.2", "pacote": "", "sha256": "", "tamanho": 0, "notas": "Versão inicial com atualização automática." }
+{
+    "versao":  "1.2.3",
+    "base":  "1.2.2",
+    "tamanho":  251958,
+    "sha256":  "94eb095da47c3fc1c98e35bd3896e5ce9b1647508ca48696dd2d8ca2f387d8cf",
+    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.3/atualizacao-1.2.3.zip",
+    "notas":  "Suporte: a equipe entra com uma senha mais curta (letras e números) em Sou do suporte. | Suporte: a administração agora vê quem está atendendo e por quanto tempo a tela de chamados ficou aberta.",
+    "publicado":  "2026-12-05T13:56:55.5092305Z"
+}
