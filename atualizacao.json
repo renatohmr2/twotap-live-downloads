@@ -1,9 +1,9 @@
 {
-    "versao":  "1.2.8",
+    "versao":  "1.2.9",
     "base":  "1.2.2",
-    "tamanho":  527731,
-    "sha256":  "82c3a679070c78191a0c609c080484b08f7f7a45fecce56a497e18e725890bb2",
-    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.8/atualizacao-1.2.8.zip",
-    "notas":  "Ícone novo do programa com a logo nova (barra de tarefas, atalho e janela) | A barra de cima da janela agora fica na cor do tema escolhido | Botão novo ao lado da engrenagem para verificar e instalar atualizações sem precisar fechar o programa",
-    "publicado":  "2026-12-05T19:37:43.1642823Z"
+    "tamanho":  533305,
+    "sha256":  "a1312cdaa2a65d04af273877937b42582ae6f77f517134d645b2e62cb90f8fb3",
+    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.9/atualizacao-1.2.9.zip",
+    "notas":  "Novo: Indique e ganhe! Crie o seu código, divulgue e ganhe 30 dias grátis a cada 5 indicações confirmadas | Código de indicação na compra por Pix: 10% de desconto na primeira compra | O ícone do programa na barra de tarefas agora se atualiza sozinho",
+    "publicado":  "2026-12-05T20:51:08.9914407Z"
 }
