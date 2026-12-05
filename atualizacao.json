@@ -1,9 +1,9 @@
 {
-    "versao":  "1.2.4",
+    "versao":  "1.2.5",
     "base":  "1.2.2",
-    "tamanho":  255289,
-    "sha256":  "fece349e9c0ba37a9742cee5da4696d68cfeb6a566123d89881e8ad331489d61",
-    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.4/atualizacao-1.2.4.zip",
-    "notas":  "Novo botão Meus chamados no menu da esquerda: converse com o suporte e veja quem está te atendendo. | Mensagens curtas (como um oi) já podem ser enviadas ao suporte. | Equipe de suporte: iniciar e pausar o atendimento, aceitar chamados da fila, transferir e finalizar.",
-    "publicado":  "2026-12-05T14:26:57.4343599Z"
+    "tamanho":  262691,
+    "sha256":  "002f708aae17b40984a640b01e345fee1f772985a4ea1a0da63a93526f2141f9",
+    "pacote":  "https://github.com/renatohmr2/twotap-live-downloads/releases/download/v1.2.5/atualizacao-1.2.5.zip",
+    "notas":  "Assinar ficou mais fácil: escolha o plano dentro do programa e pague por Pix (QR Code ou copia e cola) | Assim que o Pix é pago, a licença ativa sozinha neste computador, sem precisar copiar chave | A chave fica salva para a próxima abertura: é só clicar em Verificar Licença Salva | Renovação por Pix soma os meses na licença que você já tem",
+    "publicado":  "2026-12-05T15:39:36.8031926Z"
 }
